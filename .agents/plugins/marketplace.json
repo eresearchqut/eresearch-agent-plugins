@@ -1,0 +1,20 @@
+{
+  "name": "eresearch-agent-plugins",
+  "interface": {
+    "displayName": "QUT eResearch Agent Plugins"
+  },
+  "plugins": [
+    {
+      "name": "docs",
+      "source": {
+        "source": "local",
+        "path": "./plugins/docs"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

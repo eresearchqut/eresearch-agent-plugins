@@ -1,0 +1,12 @@
+{
+  "name": "docs",
+  "description": "QUT eResearch documentation MCP server for agents.",
+  "version": "0.1.0",
+  "author": {
+    "name": "QUT eResearch"
+  },
+  "homepage": "https://docs.eres.qut.edu.au",
+  "repository": "https://github.com/eresearchqut/eresearch-agent-plugins",
+  "keywords": ["eresearch", "qut", "docs", "documentation", "mcp"],
+  "mcpServers": "./.mcp.json"
+}

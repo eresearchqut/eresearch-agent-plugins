@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "eresearch-docs": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "myst-mcp",
+        "https://docs.eres.qut.edu.au",
+        "eResearch QUT documentation website"
+      ]
+    }
+  }
+}
